@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: #e0dada;
+    color: #333;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Navbar container */
+.navbar {
+    background-color: #1e1a1b;
+    padding: 12px 50px;
+    display: flex;
+    align-items: center; /* Vertically aligns logo and links */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+}
+
+/* Pushes the logo to the left and all <li> items to the right */
+.navbar .logo {
+    margin-right: 600px;
+    size:stretch;
+}
+
+
+.navbar .logo a {
+    display: flex;
+    align-items: center;
+    
+}
+
+.navbar .logo img {
+    height: 55px; /* Adjust size as needed */
+    width: 55px;
+    transition: transform 0.2s ease;
+}
+
+.navbar .logo a:hover img {
+    transform: scale(1.04);
+}
+
+/* List items */
+.navbar li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+}
+
+/* Anchor links */
+.navbar li a {
+    text-decoration: none;
+    color: #e4d9d9;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+/* media queries */
+@media screen and (max-width: 700px){
+    .navbar .logo{
+        margin-right: 50px;
+    }       
+    
+}
+@media screen and (max-width: 560px){
+    .navbar .logo{
+        margin-right: 20px;
+    }       
+    
+}
+
+.navbar li a:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Highlight effect for JEE & NEET PYQ */
+#jee-pyq:hover, 
+#neet-pyq:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+/* main content */
+/* General Page Background */
+body {
+    background-color: #f4f6fb;
+    color: #1e1e2f;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #1e1e2f 0%, #2d2d48 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero-content {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
+}
+
+.hero h1 span {
+    color: #818cf8;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #d1d5db;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #4f46e5;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #818cf8;
+}
+
+.btn-secondary:hover {
+    background-color: #818cf8;
+    color: #1e1e2f;
+    transform: translateY(-2px);
+}
+
+/* Stats Bar */
+.stats-bar {
+    background-color: #ffffff;
+    max-width: 1050px;
+    margin: -35px auto 50px;
+    padding: 25px 20px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.stat-item h3 {
+    font-size: 28px;
+    color: #4f46e5;
+    margin-bottom: 4px;
+}
+
+.stat-item p {
+    font-size: 14px;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #1e1e2f;
+}
+
+/* Features Grid */
+.features {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #4f46e5;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: #4b5563;
+}
+
+/* Exam Tracks */
+.tracks {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 20px;
+}
+
+.tracks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+}
+
+.track-card {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    border-top: 5px solid #4f46e5;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.neet-card {
+    border-top-color: #059669; /* Distinct emerald accent for NEET */
+}
+
+.track-card h3 {
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+.track-card p {
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+.track-link {
+    text-decoration: none;
+    font-weight: 600;
+    color: #4f46e5;
+}
+
+.neet-card .track-link {
+    color: #059669;
+}
+
+.track-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    background-color: #1e1e2f;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px 30px;
+    margin-top: 70px;
+}
+
+.footer h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #d1d5db;
+    margin-bottom: 25px;
+}
+
+.footer .copyright {
+    margin-top: 45px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 14px;
+    color: #9ca3af;
+}
+

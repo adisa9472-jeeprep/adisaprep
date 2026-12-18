@@ -1,0 +1,127 @@
+/* Active Navbar Link Highlight */
+.navbar li a.active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* About Page Hero */
+.about-hero {
+    background: linear-gradient(135deg, #1e1e2f 0%, #2d2d48 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.about-hero-content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.about-hero h1 {
+    font-size: 42px;
+    margin-bottom: 14px;
+}
+
+.about-hero h1 span {
+    color: #818cf8;
+}
+
+.about-hero p {
+    font-size: 18px;
+    color: #d1d5db;
+}
+
+/* Main About Container */
+.about-container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* Mission Two-Column Layout */
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.mission-text h2 {
+    font-size: 32px;
+    color: #1e1e2f;
+    margin-bottom: 16px;
+}
+
+.mission-text p {
+    color: #4b5563;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.mission-box {
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 12px;
+    border-left: 5px solid #4f46e5;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.mission-box h3 {
+    font-size: 22px;
+    color: #1e1e2f;
+    margin-bottom: 16px;
+}
+
+.mission-box ul {
+    padding-left: 18px;
+}
+
+.mission-box li {
+    display: list-item; /* Overrides navbar inline-block rule */
+    list-style: disc;
+    margin: 0 0 12px 0;
+    color: #374151;
+    font-size: 15px;
+}
+
+/* Values / Steps Grid */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.value-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-badge {
+    display: inline-block;
+    background-color: #eef2ff;
+    color: #4f46e5;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.value-card h3 {
+    font-size: 20px;
+    color: #1e1e2f;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    font-size: 15px;
+    color: #4b5563;
+}
